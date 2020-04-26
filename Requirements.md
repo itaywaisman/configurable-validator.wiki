@@ -4,7 +4,7 @@
 
 # High level requirements
 * Validating a collection of items.
-  * Each item must meet the configurable constraints.
+  * Each item in the collection must meet the configurable constraints.
     * A constraint can be applied for the item as a whole, or one of it's properties.
     * Examples for constraints: has a property, property is in a range, property is formatted as follows, etc.
   * The collection itself must meet the configurable collection constraints.
