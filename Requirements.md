@@ -3,7 +3,7 @@
 2. Back-end clients written in nodejs
 
 # High level requirements
-* Validating a collection of items.
+* Validating an item or a collection of items.
   * Each item in the collection must meet the configurable constraints.
     * A constraint can be applied for the item as a whole, or one of it's properties.
     * Examples for constraints: has a property, property is in a range, property is formatted as follows, etc.
